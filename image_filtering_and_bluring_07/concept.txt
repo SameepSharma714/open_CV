@@ -1,0 +1,96 @@
+image filtering proces
+Image Filtering in OpenCV
+Image filtering is a technique used in image processing to modify an image by reducing noise, smoothing, sharpening, or highlighting certain features.
+
+In simple words:
+
+Image filtering means applying a mathematical operation to the pixels of an image to produce a modified image.
+
+For example:
+
+Removing unwanted noise.
+
+Blurring an image.
+
+Sharpening an image.
+
+Detecting edges.
+
+Making objects clearer.
+
+
+
+
+
+2. Types of image filtering
+There are several important filters in OpenCV.
+
+
+
+
+
+
+
+
+
+
+1. Gaussian Filtering
+- Reduces image noise.
+- Produces a smooth, blurred image.
+- Gives more weight to nearby pixels.
+- Useful before edge detection.
+cv2.GaussianBlur()
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. Median Filtering
+- Removes salt-and-pepper noise.
+- Replaces the center pixel with the median of neighboring pixels.
+- Preserves edges better than ordinary averaging in many cases.
+cv2.medianBlur()
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. Bilateral Filtering
+- Reduces noise.
+- Preserves edges.
+- Considers both pixel distance and intensity difference.
+cv2.bilateralFilter()
+
+
+
+
+
+
+
+
+
+
+
+
+
+4. Sharpening Filter
+- Enhances image details.
+- Makes edges and textures more prominent.
+- Uses a kernel that emphasizes the center pixel.
+Usually implemented using cv2.filter2D().
